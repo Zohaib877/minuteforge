@@ -1,0 +1,1 @@
+export default function Page(){return <main className="toolpage"><div className="container prose"><h1 style={{fontSize:"3rem"}}>Contact</h1><p>Replace this page with your support email before launch.</p></div></main>}

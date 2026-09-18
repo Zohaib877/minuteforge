@@ -1,0 +1,1 @@
+export default function Page(){return <main className="toolpage"><div className="container prose"><h1 style={{fontSize:"3rem"}}>Terms</h1><p>These tools are provided for general informational and productivity use. Calculations are estimates.</p></div></main>}

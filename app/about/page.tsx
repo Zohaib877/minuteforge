@@ -1,0 +1,1 @@
+export default function Page(){return <main className="toolpage"><div className="container prose"><h1 style={{fontSize:"3rem"}}>About MinuteForge</h1><p>MinuteForge is a small collection of browser-first tools for focus, classrooms, meetings and distributed work. The goal is usefulness without sign-up friction.</p></div></main>}

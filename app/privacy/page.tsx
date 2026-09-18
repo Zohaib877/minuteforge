@@ -1,0 +1,1 @@
+export default function Page(){return <main className="toolpage"><div className="container prose"><h1 style={{fontSize:"3rem"}}>Privacy</h1><p>This starter does not send timer or calculator inputs to a server. Update this policy before launch if you add analytics, ads, affiliate tracking or forms.</p></div></main>}
